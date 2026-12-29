@@ -34,4 +34,32 @@ A Python-based analysis of shock propagation and intermediary nodes in financial
 
 ---
 
+### 2. `campus-wifi-mclp/`
+
+**Fairness-Constrained Maximal Covering Location Problem for Campus Wi-Fi Access Point Placement**
+
+A Python project that optimizes campus Wi-Fi access point placement under an installation budget and minimum coverage requirements for each zone.
+
+**Main Files and Folders**
+
+- `campus_wifi/` - model, coverage evaluation, and solvers
+- `data/` and `results/` - input datasets and saved baseline and final experiments
+- `docs/` and `tests/` - methods, findings, and automated checks
+- `generate_data.py` and `generate_large.py` - generate synthetic instances
+- `solve_exact.py` and `solve_heuristic.py` - solve one instance
+- `run_experiments.py` and `run_final_experiments.py` - run experiments
+- `plot_results.py` - generate CSV tables and PNG figures
+- `requirements.txt` - Python dependencies
+
+**Features**
+
+- Exact optimization with CBC and comparison with greedy and FA-GLS
+- Zone-level feasibility checks and independent coverage verification
+- Budget, coverage radius, and fairness sensitivity analysis
+- Scalability experiments on instances with up to 1,000 demand points
+
+**Course:** Discrete Optimization
+
+---
+
 > For more details, refer to the README files inside each project folder.
