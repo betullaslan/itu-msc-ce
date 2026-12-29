@@ -1,0 +1,130 @@
+{
+  "instance_id": "main_30_budget_4",
+  "baseline_id": "main_30",
+  "seed": 103,
+  "demand_count": 30,
+  "candidate_count": 15,
+  "zone_count": 3,
+  "p": 4,
+  "radius": 60.0,
+  "total_users": 300,
+  "solver": "COIN-OR CBC",
+  "solver_api": "COIN_CMD",
+  "solver_version": "Devel (unstable)",
+  "solver_config": {
+    "time_limit_seconds": 60.0,
+    "threads": 1,
+    "relative_gap": 0,
+    "absolute_gap": 0,
+    "random_seed": 1,
+    "time_mode": "elapsed"
+  },
+  "python_version": "3.14.10",
+  "pulp_version": "4.2.0",
+  "status": "optimal",
+  "solver_status": "Optimal",
+  "is_proven_optimal": true,
+  "has_feasible_solution": true,
+  "elapsed_seconds": 0.07345889997668564,
+  "solver_seconds": 0.07316207885742188,
+  "objective": 193,
+  "optimal_objective": 193,
+  "best_bound": 193,
+  "raw_solver_objective": 193.0,
+  "certified_relative_gap_percent": 0.0,
+  "coverage_preprocessing_seconds": 0.0001745999907143414,
+  "model_building_seconds": 0.0006707999855279922,
+  "total_seconds": 0.07546369999181479,
+  "selected_ap_ids": [
+    "AP001",
+    "AP002",
+    "AP006",
+    "AP011"
+  ],
+  "selected_aps": [
+    {
+      "id": "AP001",
+      "x": 40,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP002",
+      "x": 140,
+      "y": 40,
+      "is_anchor": false
+    },
+    {
+      "id": "AP006",
+      "x": 260,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP011",
+      "x": 480,
+      "y": 40,
+      "is_anchor": true
+    }
+  ],
+  "selected_ap_count": 4,
+  "covered_demand_ids": [
+    "D001",
+    "D002",
+    "D003",
+    "D004",
+    "D005",
+    "D006",
+    "D007",
+    "D010",
+    "D013",
+    "D014",
+    "D015",
+    "D016",
+    "D017",
+    "D023",
+    "D024",
+    "D025",
+    "D026"
+  ],
+  "covered_users": 193,
+  "coverage_percent": 64.33333333333333,
+  "zones": {
+    "A": {
+      "total_users": 140,
+      "required_ratio": 0.5,
+      "required_minimum_users": 70,
+      "covered_users": 102,
+      "achieved_ratio": 0.7285714285714285,
+      "coverage_percent": 72.85714285714285,
+      "fairness_satisfied": true
+    },
+    "B": {
+      "total_users": 100,
+      "required_ratio": 0.6,
+      "required_minimum_users": 60,
+      "covered_users": 64,
+      "achieved_ratio": 0.64,
+      "coverage_percent": 64.0,
+      "fairness_satisfied": true
+    },
+    "C": {
+      "total_users": 60,
+      "required_ratio": 0.4,
+      "required_minimum_users": 24,
+      "covered_users": 27,
+      "achieved_ratio": 0.45,
+      "coverage_percent": 45.0,
+      "fairness_satisfied": true
+    }
+  },
+  "budget_satisfied": true,
+  "feasible": true,
+  "verification_seconds": 0.00010220002150163054,
+  "input_file": "data\\scenarios\\main_30_budget_4.json",
+  "input_sha256": "c72a205d823d240c1e3cbfa5694f04f0d6a31f4883e41b7e23fa5f7b5be59f5c",
+  "dataset_seed": 103,
+  "repetition_id": 1,
+  "algorithm": "exact",
+  "algorithm_seed": 1
+}

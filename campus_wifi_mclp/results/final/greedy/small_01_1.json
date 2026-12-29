@@ -1,0 +1,104 @@
+{
+  "selected_ap_ids": [
+    "AP001",
+    "AP003",
+    "AP004"
+  ],
+  "selected_aps": [
+    {
+      "id": "AP001",
+      "x": 40,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP003",
+      "x": 260,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP004",
+      "x": 480,
+      "y": 40,
+      "is_anchor": true
+    }
+  ],
+  "selected_ap_count": 3,
+  "covered_demand_ids": [
+    "D001",
+    "D003",
+    "D005"
+  ],
+  "covered_users": 36,
+  "total_users": 66,
+  "coverage_percent": 54.54545454545455,
+  "zones": {
+    "A": {
+      "total_users": 24,
+      "required_ratio": 0.5,
+      "required_minimum_users": 12,
+      "covered_users": 13,
+      "achieved_ratio": 0.5416666666666666,
+      "coverage_percent": 54.166666666666664,
+      "fairness_satisfied": true
+    },
+    "B": {
+      "total_users": 18,
+      "required_ratio": 0.6,
+      "required_minimum_users": 11,
+      "covered_users": 12,
+      "achieved_ratio": 0.6666666666666666,
+      "coverage_percent": 66.66666666666666,
+      "fairness_satisfied": true
+    },
+    "C": {
+      "total_users": 24,
+      "required_ratio": 0.4,
+      "required_minimum_users": 10,
+      "covered_users": 11,
+      "achieved_ratio": 0.4583333333333333,
+      "coverage_percent": 45.83333333333333,
+      "fairness_satisfied": true
+    }
+  },
+  "budget_satisfied": true,
+  "feasible": true,
+  "instance_id": "small_01",
+  "algorithm": "greedy",
+  "algorithm_config": {
+    "greedy_only": true,
+    "max_repair_iterations": 50,
+    "max_local_search_iterations": 50,
+    "starts": 1
+  },
+  "algorithm_seed": null,
+  "status": "feasible",
+  "has_feasible_solution": true,
+  "objective": 36,
+  "remaining_fairness_deficit": 0.0,
+  "greedy_initial_objective": 36,
+  "greedy_initial_feasible": true,
+  "initial_fairness_deficit": 0.0,
+  "objective_after_repair": 36,
+  "feasible_after_repair": true,
+  "deficit_after_repair": 0.0,
+  "objective_after_local_search": 36,
+  "repair_iterations": 0,
+  "local_search_iterations": 0,
+  "accepted_improvements": 0,
+  "starts": 1,
+  "termination_reason": "greedy_complete",
+  "coverage_preprocessing_seconds": 9.400001727044582e-05,
+  "greedy_seconds": 8.800002979114652e-05,
+  "repair_seconds": 3.3999676816165447e-06,
+  "local_search_seconds": 1.00000761449337e-07,
+  "verification_seconds": 6.809999467805028e-05,
+  "total_seconds": 0.0002538000117056072,
+  "is_proven_optimal": false,
+  "best_bound": null,
+  "input_file": "data\\small_01.json",
+  "input_sha256": "9bda48e86d184a205611449b10192f6157a82d8b41632ce20c15a7a7ad8c52d7",
+  "dataset_seed": 101,
+  "repetition_id": 1
+}

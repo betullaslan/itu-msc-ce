@@ -1,0 +1,5 @@
+pulp[cbc]==4.2.0
+orloge==1.0.0
+cbcbox==2.929
+pytest==9.0.2
+matplotlib==3.10.9

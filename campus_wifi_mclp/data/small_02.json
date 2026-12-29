@@ -1,0 +1,204 @@
+{
+  "instance_id": "small_02",
+  "seed": 102,
+  "coordinate_unit": "m",
+  "p": 3,
+  "radius": 60.0,
+  "zones": [
+    {
+      "id": "A",
+      "name": "classrooms",
+      "tau": 0.5,
+      "bounds": [
+        0,
+        0,
+        180,
+        150
+      ]
+    },
+    {
+      "id": "B",
+      "name": "library",
+      "tau": 0.6,
+      "bounds": [
+        220,
+        0,
+        400,
+        150
+      ]
+    },
+    {
+      "id": "C",
+      "name": "common_areas",
+      "tau": 0.4,
+      "bounds": [
+        440,
+        0,
+        620,
+        150
+      ]
+    }
+  ],
+  "demand_points": [
+    {
+      "id": "D001",
+      "zone_id": "A",
+      "x": 38,
+      "y": 41,
+      "users": 14
+    },
+    {
+      "id": "D002",
+      "zone_id": "A",
+      "x": 50,
+      "y": 31,
+      "users": 11
+    },
+    {
+      "id": "D003",
+      "zone_id": "A",
+      "x": 151,
+      "y": 40,
+      "users": 7
+    },
+    {
+      "id": "D004",
+      "zone_id": "A",
+      "x": 45,
+      "y": 135,
+      "users": 7
+    },
+    {
+      "id": "D005",
+      "zone_id": "A",
+      "x": 157,
+      "y": 133,
+      "users": 6
+    },
+    {
+      "id": "D006",
+      "zone_id": "B",
+      "x": 257,
+      "y": 39,
+      "users": 25
+    },
+    {
+      "id": "D007",
+      "zone_id": "B",
+      "x": 248,
+      "y": 33,
+      "users": 17
+    },
+    {
+      "id": "D008",
+      "zone_id": "B",
+      "x": 367,
+      "y": 53,
+      "users": 7
+    },
+    {
+      "id": "D009",
+      "zone_id": "B",
+      "x": 253,
+      "y": 105,
+      "users": 9
+    },
+    {
+      "id": "D010",
+      "zone_id": "B",
+      "x": 359,
+      "y": 122,
+      "users": 7
+    },
+    {
+      "id": "D011",
+      "zone_id": "C",
+      "x": 474,
+      "y": 39,
+      "users": 17
+    },
+    {
+      "id": "D012",
+      "zone_id": "C",
+      "x": 468,
+      "y": 29,
+      "users": 10
+    },
+    {
+      "id": "D013",
+      "zone_id": "C",
+      "x": 570,
+      "y": 36,
+      "users": 12
+    },
+    {
+      "id": "D014",
+      "zone_id": "C",
+      "x": 474,
+      "y": 109,
+      "users": 11
+    },
+    {
+      "id": "D015",
+      "zone_id": "C",
+      "x": 574,
+      "y": 130,
+      "users": 10
+    }
+  ],
+  "candidate_aps": [
+    {
+      "id": "AP001",
+      "x": 40,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP002",
+      "x": 140,
+      "y": 40,
+      "is_anchor": false
+    },
+    {
+      "id": "AP003",
+      "x": 42,
+      "y": 122,
+      "is_anchor": false
+    },
+    {
+      "id": "AP004",
+      "x": 260,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP005",
+      "x": 360,
+      "y": 40,
+      "is_anchor": false
+    },
+    {
+      "id": "AP006",
+      "x": 262,
+      "y": 122,
+      "is_anchor": false
+    },
+    {
+      "id": "AP007",
+      "x": 480,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP008",
+      "x": 580,
+      "y": 40,
+      "is_anchor": false
+    }
+  ],
+  "counts": {
+    "demand_points": 15,
+    "candidate_aps": 8,
+    "zones": 3
+  }
+}

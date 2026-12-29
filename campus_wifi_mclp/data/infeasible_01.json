@@ -1,0 +1,118 @@
+{
+  "instance_id": "infeasible_01",
+  "seed": 101,
+  "coordinate_unit": "m",
+  "p": 2,
+  "radius": 60.0,
+  "zones": [
+    {
+      "id": "A",
+      "name": "classrooms",
+      "tau": 0.5,
+      "bounds": [
+        0,
+        0,
+        180,
+        150
+      ]
+    },
+    {
+      "id": "B",
+      "name": "library",
+      "tau": 0.6,
+      "bounds": [
+        220,
+        0,
+        400,
+        150
+      ]
+    },
+    {
+      "id": "C",
+      "name": "common_areas",
+      "tau": 0.4,
+      "bounds": [
+        440,
+        0,
+        620,
+        150
+      ]
+    }
+  ],
+  "demand_points": [
+    {
+      "id": "D001",
+      "zone_id": "A",
+      "x": 50,
+      "y": 36,
+      "users": 13
+    },
+    {
+      "id": "D002",
+      "zone_id": "A",
+      "x": 127,
+      "y": 50,
+      "users": 11
+    },
+    {
+      "id": "D003",
+      "zone_id": "B",
+      "x": 277,
+      "y": 29,
+      "users": 12
+    },
+    {
+      "id": "D004",
+      "zone_id": "B",
+      "x": 365,
+      "y": 24,
+      "users": 6
+    },
+    {
+      "id": "D005",
+      "zone_id": "C",
+      "x": 485,
+      "y": 57,
+      "users": 11
+    },
+    {
+      "id": "D006",
+      "zone_id": "C",
+      "x": 591,
+      "y": 30,
+      "users": 13
+    }
+  ],
+  "candidate_aps": [
+    {
+      "id": "AP001",
+      "x": 40,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP002",
+      "x": 140,
+      "y": 40,
+      "is_anchor": false
+    },
+    {
+      "id": "AP003",
+      "x": 260,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP004",
+      "x": 480,
+      "y": 40,
+      "is_anchor": true
+    }
+  ],
+  "counts": {
+    "demand_points": 6,
+    "candidate_aps": 4,
+    "zones": 3
+  },
+  "baseline_id": "small_01"
+}

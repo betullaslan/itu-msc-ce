@@ -1,0 +1,6 @@
+Final experiment verification
+
+- Independently checked coverage and feasibility for 222 saved placements.
+- Recomputed runtime medians, means and sample standard deviations from raw runs and checked repetition statuses.
+- Matched all 14 baseline input hashes.
+- Checked all eight PNG figures for labels, axes and legends.

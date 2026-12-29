@@ -1,0 +1,99 @@
+{
+  "instance_id": "small_01",
+  "baseline_id": null,
+  "seed": 101,
+  "demand_count": 6,
+  "candidate_count": 4,
+  "zone_count": 3,
+  "p": 3,
+  "radius": 60.0,
+  "total_users": 66,
+  "solver": "COIN-OR CBC",
+  "solver_api": "COIN_CMD",
+  "solver_version": "Devel (unstable)",
+  "solver_config": {
+    "time_limit_seconds": 60.0,
+    "threads": 1,
+    "relative_gap": 0,
+    "absolute_gap": 0,
+    "random_seed": 1,
+    "time_mode": "elapsed"
+  },
+  "python_version": "3.14.10",
+  "pulp_version": "4.3.1",
+  "status": "optimal",
+  "solver_status": "Optimal",
+  "is_proven_optimal": true,
+  "has_feasible_solution": true,
+  "elapsed_seconds": 0.029785599996102974,
+  "solver_seconds": 0.028572797775268555,
+  "objective": 36,
+  "optimal_objective": 36,
+  "best_bound": null,
+  "selected_ap_ids": [
+    "AP001",
+    "AP003",
+    "AP004"
+  ],
+  "selected_aps": [
+    {
+      "id": "AP001",
+      "x": 40,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP003",
+      "x": 260,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP004",
+      "x": 480,
+      "y": 40,
+      "is_anchor": true
+    }
+  ],
+  "selected_ap_count": 3,
+  "covered_demand_ids": [
+    "D001",
+    "D003",
+    "D005"
+  ],
+  "covered_users": 36,
+  "coverage_percent": 54.54545454545455,
+  "zones": {
+    "A": {
+      "total_users": 24,
+      "required_ratio": 0.5,
+      "required_minimum_users": 12,
+      "covered_users": 13,
+      "achieved_ratio": 0.5416666666666666,
+      "coverage_percent": 54.166666666666664,
+      "fairness_satisfied": true
+    },
+    "B": {
+      "total_users": 18,
+      "required_ratio": 0.6,
+      "required_minimum_users": 11,
+      "covered_users": 12,
+      "achieved_ratio": 0.6666666666666666,
+      "coverage_percent": 66.66666666666666,
+      "fairness_satisfied": true
+    },
+    "C": {
+      "total_users": 24,
+      "required_ratio": 0.4,
+      "required_minimum_users": 10,
+      "covered_users": 11,
+      "achieved_ratio": 0.4583333333333333,
+      "coverage_percent": 45.83333333333333,
+      "fairness_satisfied": true
+    }
+  },
+  "budget_satisfied": true,
+  "feasible": true,
+  "experiment": "baseline",
+  "input_sha256": "9bda48e86d184a205611449b10192f6157a82d8b41632ce20c15a7a7ad8c52d7"
+}

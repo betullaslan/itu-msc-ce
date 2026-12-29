@@ -1,0 +1,646 @@
+[
+  {
+    "instance_id": "cross_zone_150",
+    "dataset_seed": 106,
+    "demand_count": 150,
+    "candidate_count": 60,
+    "zone_count": 3,
+    "total_users": 1376,
+    "ap_budget": 9,
+    "coverage_radius": 40.0,
+    "cross_zone_candidates": 17,
+    "zones": {
+      "A": {
+        "total_users": 665,
+        "required_ratio": 0.5,
+        "required_minimum_users": 333
+      },
+      "B": {
+        "total_users": 433,
+        "required_ratio": 0.6,
+        "required_minimum_users": 260
+      },
+      "C": {
+        "total_users": 278,
+        "required_ratio": 0.82,
+        "required_minimum_users": 228
+      }
+    }
+  },
+  {
+    "instance_id": "infeasible_01",
+    "dataset_seed": 101,
+    "demand_count": 6,
+    "candidate_count": 4,
+    "zone_count": 3,
+    "total_users": 66,
+    "ap_budget": 2,
+    "coverage_radius": 60.0,
+    "cross_zone_candidates": 0,
+    "zones": {
+      "A": {
+        "total_users": 24,
+        "required_ratio": 0.5,
+        "required_minimum_users": 12
+      },
+      "B": {
+        "total_users": 18,
+        "required_ratio": 0.6,
+        "required_minimum_users": 11
+      },
+      "C": {
+        "total_users": 24,
+        "required_ratio": 0.4,
+        "required_minimum_users": 10
+      }
+    }
+  },
+  {
+    "instance_id": "main_30",
+    "dataset_seed": 103,
+    "demand_count": 30,
+    "candidate_count": 15,
+    "zone_count": 3,
+    "total_users": 300,
+    "ap_budget": 5,
+    "coverage_radius": 60.0,
+    "cross_zone_candidates": 0,
+    "zones": {
+      "A": {
+        "total_users": 140,
+        "required_ratio": 0.5,
+        "required_minimum_users": 70
+      },
+      "B": {
+        "total_users": 100,
+        "required_ratio": 0.6,
+        "required_minimum_users": 60
+      },
+      "C": {
+        "total_users": 60,
+        "required_ratio": 0.4,
+        "required_minimum_users": 24
+      }
+    }
+  },
+  {
+    "instance_id": "medium_01",
+    "dataset_seed": 104,
+    "demand_count": 60,
+    "candidate_count": 25,
+    "zone_count": 3,
+    "total_users": 580,
+    "ap_budget": 7,
+    "coverage_radius": 60.0,
+    "cross_zone_candidates": 0,
+    "zones": {
+      "A": {
+        "total_users": 192,
+        "required_ratio": 0.5,
+        "required_minimum_users": 96
+      },
+      "B": {
+        "total_users": 180,
+        "required_ratio": 0.6,
+        "required_minimum_users": 108
+      },
+      "C": {
+        "total_users": 208,
+        "required_ratio": 0.4,
+        "required_minimum_users": 84
+      }
+    }
+  },
+  {
+    "instance_id": "medium_02",
+    "dataset_seed": 105,
+    "demand_count": 100,
+    "candidate_count": 40,
+    "zone_count": 3,
+    "total_users": 1134,
+    "ap_budget": 9,
+    "coverage_radius": 60.0,
+    "cross_zone_candidates": 0,
+    "zones": {
+      "A": {
+        "total_users": 480,
+        "required_ratio": 0.5,
+        "required_minimum_users": 240
+      },
+      "B": {
+        "total_users": 330,
+        "required_ratio": 0.6,
+        "required_minimum_users": 198
+      },
+      "C": {
+        "total_users": 324,
+        "required_ratio": 0.4,
+        "required_minimum_users": 130
+      }
+    }
+  },
+  {
+    "instance_id": "small_01",
+    "dataset_seed": 101,
+    "demand_count": 6,
+    "candidate_count": 4,
+    "zone_count": 3,
+    "total_users": 66,
+    "ap_budget": 3,
+    "coverage_radius": 60.0,
+    "cross_zone_candidates": 0,
+    "zones": {
+      "A": {
+        "total_users": 24,
+        "required_ratio": 0.5,
+        "required_minimum_users": 12
+      },
+      "B": {
+        "total_users": 18,
+        "required_ratio": 0.6,
+        "required_minimum_users": 11
+      },
+      "C": {
+        "total_users": 24,
+        "required_ratio": 0.4,
+        "required_minimum_users": 10
+      }
+    }
+  },
+  {
+    "instance_id": "small_02",
+    "dataset_seed": 102,
+    "demand_count": 15,
+    "candidate_count": 8,
+    "zone_count": 3,
+    "total_users": 170,
+    "ap_budget": 3,
+    "coverage_radius": 60.0,
+    "cross_zone_candidates": 0,
+    "zones": {
+      "A": {
+        "total_users": 45,
+        "required_ratio": 0.5,
+        "required_minimum_users": 23
+      },
+      "B": {
+        "total_users": 65,
+        "required_ratio": 0.6,
+        "required_minimum_users": 39
+      },
+      "C": {
+        "total_users": 60,
+        "required_ratio": 0.4,
+        "required_minimum_users": 24
+      }
+    }
+  },
+  {
+    "instance_id": "cross_zone_150_no_zone_minimums",
+    "dataset_seed": 106,
+    "demand_count": 150,
+    "candidate_count": 60,
+    "zone_count": 3,
+    "total_users": 1376,
+    "ap_budget": 9,
+    "coverage_radius": 40.0,
+    "cross_zone_candidates": 17,
+    "zones": {
+      "A": {
+        "total_users": 665,
+        "required_ratio": 0,
+        "required_minimum_users": 0
+      },
+      "B": {
+        "total_users": 433,
+        "required_ratio": 0,
+        "required_minimum_users": 0
+      },
+      "C": {
+        "total_users": 278,
+        "required_ratio": 0,
+        "required_minimum_users": 0
+      }
+    }
+  },
+  {
+    "instance_id": "main_30_budget_4",
+    "dataset_seed": 103,
+    "demand_count": 30,
+    "candidate_count": 15,
+    "zone_count": 3,
+    "total_users": 300,
+    "ap_budget": 4,
+    "coverage_radius": 60.0,
+    "cross_zone_candidates": 0,
+    "zones": {
+      "A": {
+        "total_users": 140,
+        "required_ratio": 0.5,
+        "required_minimum_users": 70
+      },
+      "B": {
+        "total_users": 100,
+        "required_ratio": 0.6,
+        "required_minimum_users": 60
+      },
+      "C": {
+        "total_users": 60,
+        "required_ratio": 0.4,
+        "required_minimum_users": 24
+      }
+    }
+  },
+  {
+    "instance_id": "main_30_budget_6",
+    "dataset_seed": 103,
+    "demand_count": 30,
+    "candidate_count": 15,
+    "zone_count": 3,
+    "total_users": 300,
+    "ap_budget": 6,
+    "coverage_radius": 60.0,
+    "cross_zone_candidates": 0,
+    "zones": {
+      "A": {
+        "total_users": 140,
+        "required_ratio": 0.5,
+        "required_minimum_users": 70
+      },
+      "B": {
+        "total_users": 100,
+        "required_ratio": 0.6,
+        "required_minimum_users": 60
+      },
+      "C": {
+        "total_users": 60,
+        "required_ratio": 0.4,
+        "required_minimum_users": 24
+      }
+    }
+  },
+  {
+    "instance_id": "main_30_library_min_40pct",
+    "dataset_seed": 103,
+    "demand_count": 30,
+    "candidate_count": 15,
+    "zone_count": 3,
+    "total_users": 300,
+    "ap_budget": 5,
+    "coverage_radius": 60.0,
+    "cross_zone_candidates": 0,
+    "zones": {
+      "A": {
+        "total_users": 140,
+        "required_ratio": 0.5,
+        "required_minimum_users": 70
+      },
+      "B": {
+        "total_users": 100,
+        "required_ratio": 0.4,
+        "required_minimum_users": 40
+      },
+      "C": {
+        "total_users": 60,
+        "required_ratio": 0.4,
+        "required_minimum_users": 24
+      }
+    }
+  },
+  {
+    "instance_id": "main_30_library_min_80pct",
+    "dataset_seed": 103,
+    "demand_count": 30,
+    "candidate_count": 15,
+    "zone_count": 3,
+    "total_users": 300,
+    "ap_budget": 5,
+    "coverage_radius": 60.0,
+    "cross_zone_candidates": 0,
+    "zones": {
+      "A": {
+        "total_users": 140,
+        "required_ratio": 0.5,
+        "required_minimum_users": 70
+      },
+      "B": {
+        "total_users": 100,
+        "required_ratio": 0.8,
+        "required_minimum_users": 80
+      },
+      "C": {
+        "total_users": 60,
+        "required_ratio": 0.4,
+        "required_minimum_users": 24
+      }
+    }
+  },
+  {
+    "instance_id": "main_30_radius_40m",
+    "dataset_seed": 103,
+    "demand_count": 30,
+    "candidate_count": 15,
+    "zone_count": 3,
+    "total_users": 300,
+    "ap_budget": 5,
+    "coverage_radius": 40.0,
+    "cross_zone_candidates": 0,
+    "zones": {
+      "A": {
+        "total_users": 140,
+        "required_ratio": 0.5,
+        "required_minimum_users": 70
+      },
+      "B": {
+        "total_users": 100,
+        "required_ratio": 0.6,
+        "required_minimum_users": 60
+      },
+      "C": {
+        "total_users": 60,
+        "required_ratio": 0.4,
+        "required_minimum_users": 24
+      }
+    }
+  },
+  {
+    "instance_id": "main_30_radius_80m",
+    "dataset_seed": 103,
+    "demand_count": 30,
+    "candidate_count": 15,
+    "zone_count": 3,
+    "total_users": 300,
+    "ap_budget": 5,
+    "coverage_radius": 80.0,
+    "cross_zone_candidates": 0,
+    "zones": {
+      "A": {
+        "total_users": 140,
+        "required_ratio": 0.5,
+        "required_minimum_users": 70
+      },
+      "B": {
+        "total_users": 100,
+        "required_ratio": 0.6,
+        "required_minimum_users": 60
+      },
+      "C": {
+        "total_users": 60,
+        "required_ratio": 0.4,
+        "required_minimum_users": 24
+      }
+    }
+  },
+  {
+    "instance_id": "cross_zone_1000_seed_401",
+    "dataset_seed": 401,
+    "demand_count": 1000,
+    "candidate_count": 400,
+    "zone_count": 3,
+    "total_users": 9140,
+    "ap_budget": 60,
+    "coverage_radius": 40,
+    "cross_zone_candidates": 107,
+    "zones": {
+      "A": {
+        "total_users": 4510,
+        "required_ratio": 0.5,
+        "required_minimum_users": 2255
+      },
+      "B": {
+        "total_users": 2839,
+        "required_ratio": 0.6,
+        "required_minimum_users": 1704
+      },
+      "C": {
+        "total_users": 1791,
+        "required_ratio": 0.82,
+        "required_minimum_users": 1469
+      }
+    }
+  },
+  {
+    "instance_id": "cross_zone_1000_seed_402",
+    "dataset_seed": 402,
+    "demand_count": 1000,
+    "candidate_count": 400,
+    "zone_count": 3,
+    "total_users": 9277,
+    "ap_budget": 60,
+    "coverage_radius": 40,
+    "cross_zone_candidates": 107,
+    "zones": {
+      "A": {
+        "total_users": 4584,
+        "required_ratio": 0.5,
+        "required_minimum_users": 2292
+      },
+      "B": {
+        "total_users": 2867,
+        "required_ratio": 0.6,
+        "required_minimum_users": 1721
+      },
+      "C": {
+        "total_users": 1826,
+        "required_ratio": 0.82,
+        "required_minimum_users": 1498
+      }
+    }
+  },
+  {
+    "instance_id": "cross_zone_1000_seed_403",
+    "dataset_seed": 403,
+    "demand_count": 1000,
+    "candidate_count": 400,
+    "zone_count": 3,
+    "total_users": 9210,
+    "ap_budget": 60,
+    "coverage_radius": 40,
+    "cross_zone_candidates": 109,
+    "zones": {
+      "A": {
+        "total_users": 4521,
+        "required_ratio": 0.5,
+        "required_minimum_users": 2261
+      },
+      "B": {
+        "total_users": 2845,
+        "required_ratio": 0.6,
+        "required_minimum_users": 1707
+      },
+      "C": {
+        "total_users": 1844,
+        "required_ratio": 0.82,
+        "required_minimum_users": 1513
+      }
+    }
+  },
+  {
+    "instance_id": "cross_zone_300_seed_201",
+    "dataset_seed": 201,
+    "demand_count": 300,
+    "candidate_count": 120,
+    "zone_count": 3,
+    "total_users": 2793,
+    "ap_budget": 18,
+    "coverage_radius": 40,
+    "cross_zone_candidates": 34,
+    "zones": {
+      "A": {
+        "total_users": 1351,
+        "required_ratio": 0.5,
+        "required_minimum_users": 676
+      },
+      "B": {
+        "total_users": 866,
+        "required_ratio": 0.6,
+        "required_minimum_users": 520
+      },
+      "C": {
+        "total_users": 576,
+        "required_ratio": 0.82,
+        "required_minimum_users": 473
+      }
+    }
+  },
+  {
+    "instance_id": "cross_zone_300_seed_202",
+    "dataset_seed": 202,
+    "demand_count": 300,
+    "candidate_count": 120,
+    "zone_count": 3,
+    "total_users": 2741,
+    "ap_budget": 18,
+    "coverage_radius": 40,
+    "cross_zone_candidates": 33,
+    "zones": {
+      "A": {
+        "total_users": 1339,
+        "required_ratio": 0.5,
+        "required_minimum_users": 670
+      },
+      "B": {
+        "total_users": 875,
+        "required_ratio": 0.6,
+        "required_minimum_users": 525
+      },
+      "C": {
+        "total_users": 527,
+        "required_ratio": 0.82,
+        "required_minimum_users": 433
+      }
+    }
+  },
+  {
+    "instance_id": "cross_zone_300_seed_203",
+    "dataset_seed": 203,
+    "demand_count": 300,
+    "candidate_count": 120,
+    "zone_count": 3,
+    "total_users": 2675,
+    "ap_budget": 18,
+    "coverage_radius": 40,
+    "cross_zone_candidates": 32,
+    "zones": {
+      "A": {
+        "total_users": 1294,
+        "required_ratio": 0.5,
+        "required_minimum_users": 647
+      },
+      "B": {
+        "total_users": 813,
+        "required_ratio": 0.6,
+        "required_minimum_users": 488
+      },
+      "C": {
+        "total_users": 568,
+        "required_ratio": 0.82,
+        "required_minimum_users": 466
+      }
+    }
+  },
+  {
+    "instance_id": "cross_zone_600_seed_301",
+    "dataset_seed": 301,
+    "demand_count": 600,
+    "candidate_count": 240,
+    "zone_count": 3,
+    "total_users": 5495,
+    "ap_budget": 36,
+    "coverage_radius": 40,
+    "cross_zone_candidates": 67,
+    "zones": {
+      "A": {
+        "total_users": 2737,
+        "required_ratio": 0.5,
+        "required_minimum_users": 1369
+      },
+      "B": {
+        "total_users": 1700,
+        "required_ratio": 0.6,
+        "required_minimum_users": 1020
+      },
+      "C": {
+        "total_users": 1058,
+        "required_ratio": 0.82,
+        "required_minimum_users": 868
+      }
+    }
+  },
+  {
+    "instance_id": "cross_zone_600_seed_302",
+    "dataset_seed": 302,
+    "demand_count": 600,
+    "candidate_count": 240,
+    "zone_count": 3,
+    "total_users": 5569,
+    "ap_budget": 36,
+    "coverage_radius": 40,
+    "cross_zone_candidates": 68,
+    "zones": {
+      "A": {
+        "total_users": 2714,
+        "required_ratio": 0.5,
+        "required_minimum_users": 1357
+      },
+      "B": {
+        "total_users": 1757,
+        "required_ratio": 0.6,
+        "required_minimum_users": 1055
+      },
+      "C": {
+        "total_users": 1098,
+        "required_ratio": 0.82,
+        "required_minimum_users": 901
+      }
+    }
+  },
+  {
+    "instance_id": "cross_zone_600_seed_303",
+    "dataset_seed": 303,
+    "demand_count": 600,
+    "candidate_count": 240,
+    "zone_count": 3,
+    "total_users": 5349,
+    "ap_budget": 36,
+    "coverage_radius": 40,
+    "cross_zone_candidates": 67,
+    "zones": {
+      "A": {
+        "total_users": 2637,
+        "required_ratio": 0.5,
+        "required_minimum_users": 1319
+      },
+      "B": {
+        "total_users": 1649,
+        "required_ratio": 0.6,
+        "required_minimum_users": 990
+      },
+      "C": {
+        "total_users": 1063,
+        "required_ratio": 0.82,
+        "required_minimum_users": 872
+      }
+    }
+  }
+]

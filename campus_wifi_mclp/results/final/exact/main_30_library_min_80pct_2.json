@@ -1,0 +1,139 @@
+{
+  "instance_id": "main_30_library_min_80pct",
+  "baseline_id": "main_30",
+  "seed": 103,
+  "demand_count": 30,
+  "candidate_count": 15,
+  "zone_count": 3,
+  "p": 5,
+  "radius": 60.0,
+  "total_users": 300,
+  "solver": "COIN-OR CBC",
+  "solver_api": "COIN_CMD",
+  "solver_version": "Devel (unstable)",
+  "solver_config": {
+    "time_limit_seconds": 60.0,
+    "threads": 1,
+    "relative_gap": 0,
+    "absolute_gap": 0,
+    "random_seed": 1,
+    "time_mode": "elapsed"
+  },
+  "python_version": "3.14.10",
+  "pulp_version": "4.2.0",
+  "status": "optimal",
+  "solver_status": "Optimal",
+  "is_proven_optimal": true,
+  "has_feasible_solution": true,
+  "elapsed_seconds": 0.04030599998077378,
+  "solver_seconds": 0.03991198539733887,
+  "objective": 193,
+  "optimal_objective": 193,
+  "best_bound": 193,
+  "raw_solver_objective": 193.0,
+  "certified_relative_gap_percent": 0.0,
+  "coverage_preprocessing_seconds": 0.00033140002051368356,
+  "model_building_seconds": 0.0011295999865978956,
+  "total_seconds": 0.04303210001671687,
+  "selected_ap_ids": [
+    "AP001",
+    "AP006",
+    "AP008",
+    "AP010",
+    "AP011"
+  ],
+  "selected_aps": [
+    {
+      "id": "AP001",
+      "x": 40,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP006",
+      "x": 260,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP008",
+      "x": 262,
+      "y": 122,
+      "is_anchor": false
+    },
+    {
+      "id": "AP010",
+      "x": 369,
+      "y": 56,
+      "is_anchor": false
+    },
+    {
+      "id": "AP011",
+      "x": 480,
+      "y": 40,
+      "is_anchor": true
+    }
+  ],
+  "selected_ap_count": 5,
+  "covered_demand_ids": [
+    "D001",
+    "D002",
+    "D003",
+    "D004",
+    "D005",
+    "D006",
+    "D013",
+    "D014",
+    "D015",
+    "D016",
+    "D017",
+    "D018",
+    "D019",
+    "D021",
+    "D022",
+    "D023",
+    "D024",
+    "D025",
+    "D026"
+  ],
+  "covered_users": 193,
+  "coverage_percent": 64.33333333333333,
+  "zones": {
+    "A": {
+      "total_users": 140,
+      "required_ratio": 0.5,
+      "required_minimum_users": 70,
+      "covered_users": 76,
+      "achieved_ratio": 0.5428571428571428,
+      "coverage_percent": 54.285714285714285,
+      "fairness_satisfied": true
+    },
+    "B": {
+      "total_users": 100,
+      "required_ratio": 0.8,
+      "required_minimum_users": 80,
+      "covered_users": 90,
+      "achieved_ratio": 0.9,
+      "coverage_percent": 90.0,
+      "fairness_satisfied": true
+    },
+    "C": {
+      "total_users": 60,
+      "required_ratio": 0.4,
+      "required_minimum_users": 24,
+      "covered_users": 27,
+      "achieved_ratio": 0.45,
+      "coverage_percent": 45.0,
+      "fairness_satisfied": true
+    }
+  },
+  "budget_satisfied": true,
+  "feasible": true,
+  "verification_seconds": 0.00010699999984353781,
+  "input_file": "data\\scenarios\\main_30_library_min_80pct.json",
+  "input_sha256": "247d3e38876ba1ed8dccfdc89a0927ec29421873e240c1e391b66a4732cfb5ff",
+  "dataset_seed": 103,
+  "repetition_id": 2,
+  "algorithm": "exact",
+  "algorithm_seed": 1
+}

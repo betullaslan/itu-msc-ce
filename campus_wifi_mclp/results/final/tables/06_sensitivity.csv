@@ -1,0 +1,10 @@
+instance_id,exact_objective,greedy_objective,heuristic_objective,heuristic_feasible,heuristic_optimality_gap_percent
+cross_zone_150,964,923,936,True,2.904564315352697
+main_30,213,213,213,True,0.0
+cross_zone_150_no_zone_minimums,1086,1044,1081,True,0.4604051565377532
+main_30_budget_4,193,193,193,True,0.0
+main_30_budget_6,231,231,231,True,0.0
+main_30_library_min_40pct,213,213,213,True,0.0
+main_30_library_min_80pct,193,193,193,True,0.0
+main_30_radius_40m,213,213,213,True,0.0
+main_30_radius_80m,235,235,235,True,0.0

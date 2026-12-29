@@ -1,0 +1,125 @@
+{
+  "selected_ap_ids": [
+    "AP001",
+    "AP002",
+    "AP006",
+    "AP011"
+  ],
+  "selected_aps": [
+    {
+      "id": "AP001",
+      "x": 40,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP002",
+      "x": 140,
+      "y": 40,
+      "is_anchor": false
+    },
+    {
+      "id": "AP006",
+      "x": 260,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP011",
+      "x": 480,
+      "y": 40,
+      "is_anchor": true
+    }
+  ],
+  "selected_ap_count": 4,
+  "covered_demand_ids": [
+    "D001",
+    "D002",
+    "D003",
+    "D004",
+    "D005",
+    "D006",
+    "D007",
+    "D010",
+    "D013",
+    "D014",
+    "D015",
+    "D016",
+    "D017",
+    "D023",
+    "D024",
+    "D025",
+    "D026"
+  ],
+  "covered_users": 193,
+  "total_users": 300,
+  "coverage_percent": 64.33333333333333,
+  "zones": {
+    "A": {
+      "total_users": 140,
+      "required_ratio": 0.5,
+      "required_minimum_users": 70,
+      "covered_users": 102,
+      "achieved_ratio": 0.7285714285714285,
+      "coverage_percent": 72.85714285714285,
+      "fairness_satisfied": true
+    },
+    "B": {
+      "total_users": 100,
+      "required_ratio": 0.6,
+      "required_minimum_users": 60,
+      "covered_users": 64,
+      "achieved_ratio": 0.64,
+      "coverage_percent": 64.0,
+      "fairness_satisfied": true
+    },
+    "C": {
+      "total_users": 60,
+      "required_ratio": 0.4,
+      "required_minimum_users": 24,
+      "covered_users": 27,
+      "achieved_ratio": 0.45,
+      "coverage_percent": 45.0,
+      "fairness_satisfied": true
+    }
+  },
+  "budget_satisfied": true,
+  "feasible": true,
+  "instance_id": "main_30_budget_4",
+  "algorithm": "greedy",
+  "algorithm_config": {
+    "greedy_only": true,
+    "max_repair_iterations": 50,
+    "max_local_search_iterations": 50,
+    "starts": 1
+  },
+  "algorithm_seed": null,
+  "status": "feasible",
+  "has_feasible_solution": true,
+  "objective": 193,
+  "remaining_fairness_deficit": 0.0,
+  "greedy_initial_objective": 193,
+  "greedy_initial_feasible": true,
+  "initial_fairness_deficit": 0.0,
+  "objective_after_repair": 193,
+  "feasible_after_repair": true,
+  "deficit_after_repair": 0.0,
+  "objective_after_local_search": 193,
+  "repair_iterations": 0,
+  "local_search_iterations": 0,
+  "accepted_improvements": 0,
+  "starts": 1,
+  "termination_reason": "greedy_complete",
+  "coverage_preprocessing_seconds": 0.0002861999673768878,
+  "greedy_seconds": 0.00034359999699518085,
+  "repair_seconds": 8.700008038431406e-06,
+  "local_search_seconds": 2.00001522898674e-07,
+  "verification_seconds": 0.00027489999774843454,
+  "total_seconds": 0.0009136999724432826,
+  "is_proven_optimal": false,
+  "best_bound": null,
+  "input_file": "data\\scenarios\\main_30_budget_4.json",
+  "input_sha256": "c72a205d823d240c1e3cbfa5694f04f0d6a31f4883e41b7e23fa5f7b5be59f5c",
+  "dataset_seed": 103,
+  "repetition_id": 5
+}

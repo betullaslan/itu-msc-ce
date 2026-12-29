@@ -1,0 +1,107 @@
+{
+  "selected_ap_ids": [
+    "AP001",
+    "AP004",
+    "AP007"
+  ],
+  "selected_aps": [
+    {
+      "id": "AP001",
+      "x": 40,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP004",
+      "x": 260,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP007",
+      "x": 480,
+      "y": 40,
+      "is_anchor": true
+    }
+  ],
+  "selected_ap_count": 3,
+  "covered_demand_ids": [
+    "D001",
+    "D002",
+    "D006",
+    "D007",
+    "D011",
+    "D012"
+  ],
+  "covered_users": 94,
+  "total_users": 170,
+  "coverage_percent": 55.294117647058826,
+  "zones": {
+    "A": {
+      "total_users": 45,
+      "required_ratio": 0.5,
+      "required_minimum_users": 23,
+      "covered_users": 25,
+      "achieved_ratio": 0.5555555555555556,
+      "coverage_percent": 55.55555555555556,
+      "fairness_satisfied": true
+    },
+    "B": {
+      "total_users": 65,
+      "required_ratio": 0.6,
+      "required_minimum_users": 39,
+      "covered_users": 42,
+      "achieved_ratio": 0.6461538461538462,
+      "coverage_percent": 64.61538461538461,
+      "fairness_satisfied": true
+    },
+    "C": {
+      "total_users": 60,
+      "required_ratio": 0.4,
+      "required_minimum_users": 24,
+      "covered_users": 27,
+      "achieved_ratio": 0.45,
+      "coverage_percent": 45.0,
+      "fairness_satisfied": true
+    }
+  },
+  "budget_satisfied": true,
+  "feasible": true,
+  "instance_id": "small_02",
+  "algorithm": "heuristic",
+  "algorithm_config": {
+    "greedy_only": false,
+    "max_repair_iterations": 50,
+    "max_local_search_iterations": 50,
+    "starts": 1
+  },
+  "algorithm_seed": null,
+  "status": "feasible",
+  "has_feasible_solution": true,
+  "objective": 94,
+  "remaining_fairness_deficit": 0.0,
+  "greedy_initial_objective": 94,
+  "greedy_initial_feasible": true,
+  "initial_fairness_deficit": 0.0,
+  "objective_after_repair": 94,
+  "feasible_after_repair": true,
+  "deficit_after_repair": 0.0,
+  "objective_after_local_search": 94,
+  "repair_iterations": 0,
+  "local_search_iterations": 0,
+  "accepted_improvements": 0,
+  "starts": 1,
+  "termination_reason": "no_improving_swap",
+  "coverage_preprocessing_seconds": 0.0002022999688051641,
+  "greedy_seconds": 0.00013350002700462937,
+  "repair_seconds": 6.599992047995329e-06,
+  "local_search_seconds": 7.6299998909235e-05,
+  "verification_seconds": 0.0001270999782718718,
+  "total_seconds": 0.0005459999665617943,
+  "is_proven_optimal": false,
+  "best_bound": null,
+  "input_file": "data\\small_02.json",
+  "input_sha256": "655d9c1e2fb5898702de005e6ff2cea5108d90e860afbacb3b6f0d62260f3c03",
+  "dataset_seed": 102,
+  "repetition_id": 4
+}

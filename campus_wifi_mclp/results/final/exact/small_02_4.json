@@ -1,0 +1,112 @@
+{
+  "instance_id": "small_02",
+  "baseline_id": null,
+  "seed": 102,
+  "demand_count": 15,
+  "candidate_count": 8,
+  "zone_count": 3,
+  "p": 3,
+  "radius": 60.0,
+  "total_users": 170,
+  "solver": "COIN-OR CBC",
+  "solver_api": "COIN_CMD",
+  "solver_version": "Devel (unstable)",
+  "solver_config": {
+    "time_limit_seconds": 60.0,
+    "threads": 1,
+    "relative_gap": 0,
+    "absolute_gap": 0,
+    "random_seed": 1,
+    "time_mode": "elapsed"
+  },
+  "python_version": "3.14.10",
+  "pulp_version": "4.2.0",
+  "status": "optimal",
+  "solver_status": "Optimal",
+  "is_proven_optimal": true,
+  "has_feasible_solution": true,
+  "elapsed_seconds": 0.03550100000575185,
+  "solver_seconds": 0.0351102352142334,
+  "objective": 94,
+  "optimal_objective": 94,
+  "best_bound": 94,
+  "raw_solver_objective": 94.0,
+  "certified_relative_gap_percent": 0.0,
+  "coverage_preprocessing_seconds": 0.00016390002565458417,
+  "model_building_seconds": 0.0007245999877341092,
+  "total_seconds": 0.038061900006141514,
+  "selected_ap_ids": [
+    "AP001",
+    "AP004",
+    "AP007"
+  ],
+  "selected_aps": [
+    {
+      "id": "AP001",
+      "x": 40,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP004",
+      "x": 260,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP007",
+      "x": 480,
+      "y": 40,
+      "is_anchor": true
+    }
+  ],
+  "selected_ap_count": 3,
+  "covered_demand_ids": [
+    "D001",
+    "D002",
+    "D006",
+    "D007",
+    "D011",
+    "D012"
+  ],
+  "covered_users": 94,
+  "coverage_percent": 55.294117647058826,
+  "zones": {
+    "A": {
+      "total_users": 45,
+      "required_ratio": 0.5,
+      "required_minimum_users": 23,
+      "covered_users": 25,
+      "achieved_ratio": 0.5555555555555556,
+      "coverage_percent": 55.55555555555556,
+      "fairness_satisfied": true
+    },
+    "B": {
+      "total_users": 65,
+      "required_ratio": 0.6,
+      "required_minimum_users": 39,
+      "covered_users": 42,
+      "achieved_ratio": 0.6461538461538462,
+      "coverage_percent": 64.61538461538461,
+      "fairness_satisfied": true
+    },
+    "C": {
+      "total_users": 60,
+      "required_ratio": 0.4,
+      "required_minimum_users": 24,
+      "covered_users": 27,
+      "achieved_ratio": 0.45,
+      "coverage_percent": 45.0,
+      "fairness_satisfied": true
+    }
+  },
+  "budget_satisfied": true,
+  "feasible": true,
+  "verification_seconds": 0.00011530000483617187,
+  "input_file": "data\\small_02.json",
+  "input_sha256": "655d9c1e2fb5898702de005e6ff2cea5108d90e860afbacb3b6f0d62260f3c03",
+  "dataset_seed": 102,
+  "repetition_id": 4,
+  "algorithm": "exact",
+  "algorithm_seed": 1
+}

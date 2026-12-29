@@ -1,0 +1,352 @@
+{
+  "instance_id": "main_30_radius_80m",
+  "seed": 103,
+  "coordinate_unit": "m",
+  "p": 5,
+  "radius": 80.0,
+  "zones": [
+    {
+      "id": "A",
+      "name": "classrooms",
+      "tau": 0.5,
+      "bounds": [
+        0,
+        0,
+        180,
+        150
+      ]
+    },
+    {
+      "id": "B",
+      "name": "library",
+      "tau": 0.6,
+      "bounds": [
+        220,
+        0,
+        400,
+        150
+      ]
+    },
+    {
+      "id": "C",
+      "name": "common_areas",
+      "tau": 0.4,
+      "bounds": [
+        440,
+        0,
+        620,
+        150
+      ]
+    }
+  ],
+  "demand_points": [
+    {
+      "id": "D001",
+      "zone_id": "A",
+      "x": 25,
+      "y": 43,
+      "users": 10
+    },
+    {
+      "id": "D002",
+      "zone_id": "A",
+      "x": 40,
+      "y": 37,
+      "users": 15
+    },
+    {
+      "id": "D003",
+      "zone_id": "A",
+      "x": 57,
+      "y": 29,
+      "users": 7
+    },
+    {
+      "id": "D004",
+      "zone_id": "A",
+      "x": 52,
+      "y": 42,
+      "users": 11
+    },
+    {
+      "id": "D005",
+      "zone_id": "A",
+      "x": 48,
+      "y": 34,
+      "users": 15
+    },
+    {
+      "id": "D006",
+      "zone_id": "A",
+      "x": 34,
+      "y": 40,
+      "users": 18
+    },
+    {
+      "id": "D007",
+      "zone_id": "A",
+      "x": 146,
+      "y": 56,
+      "users": 13
+    },
+    {
+      "id": "D008",
+      "zone_id": "A",
+      "x": 27,
+      "y": 136,
+      "users": 8
+    },
+    {
+      "id": "D009",
+      "zone_id": "A",
+      "x": 145,
+      "y": 113,
+      "users": 9
+    },
+    {
+      "id": "D010",
+      "zone_id": "A",
+      "x": 144,
+      "y": 27,
+      "users": 13
+    },
+    {
+      "id": "D011",
+      "zone_id": "A",
+      "x": 26,
+      "y": 129,
+      "users": 10
+    },
+    {
+      "id": "D012",
+      "zone_id": "A",
+      "x": 133,
+      "y": 131,
+      "users": 11
+    },
+    {
+      "id": "D013",
+      "zone_id": "B",
+      "x": 255,
+      "y": 30,
+      "users": 11
+    },
+    {
+      "id": "D014",
+      "zone_id": "B",
+      "x": 249,
+      "y": 27,
+      "users": 9
+    },
+    {
+      "id": "D015",
+      "zone_id": "B",
+      "x": 263,
+      "y": 52,
+      "users": 14
+    },
+    {
+      "id": "D016",
+      "zone_id": "B",
+      "x": 260,
+      "y": 32,
+      "users": 14
+    },
+    {
+      "id": "D017",
+      "zone_id": "B",
+      "x": 271,
+      "y": 43,
+      "users": 16
+    },
+    {
+      "id": "D018",
+      "zone_id": "B",
+      "x": 363,
+      "y": 40,
+      "users": 6
+    },
+    {
+      "id": "D019",
+      "zone_id": "B",
+      "x": 251,
+      "y": 130,
+      "users": 5
+    },
+    {
+      "id": "D020",
+      "zone_id": "B",
+      "x": 350,
+      "y": 124,
+      "users": 10
+    },
+    {
+      "id": "D021",
+      "zone_id": "B",
+      "x": 362,
+      "y": 33,
+      "users": 7
+    },
+    {
+      "id": "D022",
+      "zone_id": "B",
+      "x": 275,
+      "y": 126,
+      "users": 8
+    },
+    {
+      "id": "D023",
+      "zone_id": "C",
+      "x": 480,
+      "y": 37,
+      "users": 8
+    },
+    {
+      "id": "D024",
+      "zone_id": "C",
+      "x": 470,
+      "y": 51,
+      "users": 4
+    },
+    {
+      "id": "D025",
+      "zone_id": "C",
+      "x": 493,
+      "y": 57,
+      "users": 9
+    },
+    {
+      "id": "D026",
+      "zone_id": "C",
+      "x": 483,
+      "y": 28,
+      "users": 6
+    },
+    {
+      "id": "D027",
+      "zone_id": "C",
+      "x": 576,
+      "y": 26,
+      "users": 4
+    },
+    {
+      "id": "D028",
+      "zone_id": "C",
+      "x": 472,
+      "y": 106,
+      "users": 10
+    },
+    {
+      "id": "D029",
+      "zone_id": "C",
+      "x": 583,
+      "y": 139,
+      "users": 13
+    },
+    {
+      "id": "D030",
+      "zone_id": "C",
+      "x": 578,
+      "y": 48,
+      "users": 6
+    }
+  ],
+  "candidate_aps": [
+    {
+      "id": "AP001",
+      "x": 40,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP002",
+      "x": 140,
+      "y": 40,
+      "is_anchor": false
+    },
+    {
+      "id": "AP003",
+      "x": 42,
+      "y": 122,
+      "is_anchor": false
+    },
+    {
+      "id": "AP004",
+      "x": 140,
+      "y": 122,
+      "is_anchor": false
+    },
+    {
+      "id": "AP005",
+      "x": 124,
+      "y": 120,
+      "is_anchor": false
+    },
+    {
+      "id": "AP006",
+      "x": 260,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP007",
+      "x": 360,
+      "y": 40,
+      "is_anchor": false
+    },
+    {
+      "id": "AP008",
+      "x": 262,
+      "y": 122,
+      "is_anchor": false
+    },
+    {
+      "id": "AP009",
+      "x": 360,
+      "y": 122,
+      "is_anchor": false
+    },
+    {
+      "id": "AP010",
+      "x": 369,
+      "y": 56,
+      "is_anchor": false
+    },
+    {
+      "id": "AP011",
+      "x": 480,
+      "y": 40,
+      "is_anchor": true
+    },
+    {
+      "id": "AP012",
+      "x": 580,
+      "y": 40,
+      "is_anchor": false
+    },
+    {
+      "id": "AP013",
+      "x": 482,
+      "y": 122,
+      "is_anchor": false
+    },
+    {
+      "id": "AP014",
+      "x": 580,
+      "y": 122,
+      "is_anchor": false
+    },
+    {
+      "id": "AP015",
+      "x": 491,
+      "y": 106,
+      "is_anchor": false
+    }
+  ],
+  "counts": {
+    "demand_points": 30,
+    "candidate_aps": 15,
+    "zones": 3
+  },
+  "baseline_id": "main_30"
+}
